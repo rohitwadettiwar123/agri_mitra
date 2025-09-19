@@ -1,0 +1,82 @@
+<!DOCTYPE html> 
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agri Mitra 🌱</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 🌟 Navbar -->
+  <nav class="navbar">
+    <div class="logo">Agri<span>Mitra🌱</span></div>
+    <ul>
+      <li><a href="#hero">मुख्यपृष्ठ</a></li>
+      <li><a href="#gallery">गॅलरी</a></li>
+      <li><a href="#about">माहिती</a></li>
+    </ul>
+    <!-- 🔄 Language Switch -->
+    <select id="language-switch">
+      <option value="mr">मराठी</option>
+      <option value="en">English</option>
+    </select>
+  </nav>
+
+  <!-- 🌟 Hero Section -->
+  <header id="hero" class="hero">
+    <div class="hero-content">
+      <h1 class="animate-text">शेतकरी <span>आरोग्यदायी पीक</span>, सुरक्षित <span>भविष्य</span></h1>
+      <p>तुमच्या शेताचे आरोग्य महत्वाचे आहे. चांगल्या जीवनासाठी टिप्स आणि माहिती जाणून घ्या.</p>
+      <a href="#gallery" class="btn">अन्वेषण करा</a>
+    </div>
+    <div class="floating-shapes"></div>
+  </header>
+
+  <!-- 🌟 Gallery Section -->
+  <section id="gallery" class="gallery-section">
+    <h2>जागरूकता गॅलरी</h2>
+    <div class="slider">
+      <div class="slides">
+        <img src=" https://i.ytimg.com/vi/gjMIh19zH7k/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCY-nVZKgWNztt5Cunrs93mffPWZA " width="150" height="200"alt="जागरूकता 1" />
+        <img src=" https://vegcropshotline.org//wp-content/uploads/2018/07/DanLeaf2.jpg  "width="150" height="200" alt="जागरूकता 2" />
+        <img src=" https://www.fertilizer-machines.com/wp-content/uploads/2018/10/Basic-Principles-of-Fertilizer-Application.jpg  " width="150" height="200" alt="जागरूकता 3" />
+        <img src="https://thumbs.dreamstime.com/b/view-farm-rows-crops-growing-fields-view-farm-rows-crops-growing-fields-created-275914629.jpg " width="150" height="200" alt="जागरूकता 4" />
+      </div>
+    </div>
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </section>
+
+  <!-- 🌟 About Section -->
+  <section id="about" class="about">
+    <h2>आमच्याबद्दल</h2>
+    <p>
+      आम्ही शेतकरी मित्रांना पिकांची काळजी, रोग, हवामान आणि बाजारभावाची माहिती पुरवतो.
+      आमचे ध्येय शेतकऱ्यांना ज्ञानाने सक्षम करणे आहे.
+    </p>
+    <div class="cards">
+      <div class="card">🌾 पिकांची काळजी</div>
+      <div class="card">☀️ हवामान अंदाज</div>
+      <div class="card">🐛 कीड नियंत्रण</div>
+      <div class="card">💰 बाजारभाव</div>
+    </div>
+  </section>
+
+  <!-- 🌟 Chatbot Integration -->
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+  <script type="module">
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+    createChat({
+      webhookUrl: 'https://rohitwadettiwar.app.n8n.cloud/webhook/97fb6f7a-6a3d-4206-ba9b-b22b800b9a3c/chat',
+    });
+  </script>
+
+  <!-- 🌟 Footer -->
+  <footer>
+    <p>© 2025 Agri Mitra 🌱 | Designed with ❤️ for Farmers</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
